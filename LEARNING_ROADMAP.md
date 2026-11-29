@@ -21,6 +21,8 @@
 
 ## Semester 1 - Foundations
 
+- University Subjects: Probability, Statistics & Linear Algebra; Programming for Problem Solving Using Python; Web Dev I; Basics of Electronics & Digital Logic Design; CS Fundamentals & Career Pathways; Maker Lab.
+
 - Subjects: Programming for Problem Solving Using Python, Probability, Statistics and Linear Algebra, Computer Science Fundamentals.
 - Skills: Python, Linux, Git/GitHub and binary number systems.
 - Projects: CSE103 Lab Portfolio and GitHub Profile README.
@@ -30,6 +32,8 @@
 
 ## Semester 2 - Core Computer Science
 
+- University Subjects: Discrete Mathematics; Problem Solving with C++; Web Dev II; Engineering Physics; AI Fluency & Digital Intelligence; Design Thinking & Prototyping; Environmental Studies; Summer Internship-I.
+
 - Planned topics: Data Structures, Python OOP and C++ basics.
 - Skills: Arrays, linked lists, stacks, queues and trees.
 - Project: Implement five data structures with documentation.
@@ -37,6 +41,8 @@
 - Platforms: LeetCode 50 Easy problems and GeeksForGeeks.
 
 ## Semester 3 - Intermediate
+
+- University Subjects: Data Structures; Database Management Systems; Computer Organization & System Architecture; Web Dev III; Data Handling, Visualization & Feature Engineering; Foundations of Everyday Communication; Competitive Coding I; Summer Internship-I Assessment.
 
 - Planned topics: DBMS, Computer Networks and Operating Systems.
 - Skills: MySQL, SQL joins, HTML, CSS and JavaScript.
@@ -46,6 +52,8 @@
 
 ## Semester 4 - Intermediate Advanced
 
+- University Subjects: Design & Analysis of Algorithms; Operating Systems; Object-Oriented Programming with Java; Value-Added Course II; Introduction to Machine Learning; Professional & Workplace Communication; Competitive Coding II; Minor Project I; Summer Internship-II.
+
 - Planned topics: Design and Analysis of Algorithms and Software Engineering.
 - Skills: Flask, SQLite and REST APIs.
 - Project: Full-stack Task Manager application.
@@ -54,6 +62,8 @@
 - Career target: Start applying for internships.
 
 ## Semester 5 - AI/ML Specialisation
+
+- University Subjects: Software Engineering & System Design; Computer Networks; Applied Classical Machine Learning; Neural Networks & Deep Learning; Advanced Communication and Interview Mastery; Competitive Coding III; Summer Internship-II Assessment.
 
 - Track B: Data Science and Artificial Intelligence.
 - Skills: NumPy, Pandas, Scikit-learn, TensorFlow and Jupyter Notebook.
@@ -65,6 +75,8 @@
 - Internship target: Two-month summer internship.
 
 ## Semester 6 - Industry Ready
+
+- University Subjects: Cloud Computing & DevOps; Professional Problem Solving & Career Readiness-I; NLP & LLM Applications; ML Engineering, MLOps & Production Systems; Arithmetic & Reasoning; Value-Added Course III; Minor Project II; Summer Internship-III.
 
 - Capstone: Major AI/ML team project with 3-4 members.
 - Resume: Include three projects, internship and earned certifications.
